@@ -38,3 +38,13 @@ Video:
 ## Using Keyboard inputs over a web-based server
 
 Video:
+
+## Issues with porting on Galileo
+
+We tried running the same code with same pin connections on the Arduino part of Intel Galileo Gen 2 but we were unsuccessful. The issues is probably with the SPI pin header. 
+
+Some references to the SPI pin issues on Galileo:
+http://www.emutexlabs.com/component/content/article?id=203:getting-started-with-intel-galileo-gen-2
+Galileo pin config: http://www.intel.com/newsroom/kits/quark/galileo/pdfs/Intel_Galileo_Datasheet.pdf
+Arduino pin config: http://arduino.cc/en/main/arduinoBoardUno
+Arduino Galileo: http://arduino.cc/en/ArduinoCertified/IntelGalileo
