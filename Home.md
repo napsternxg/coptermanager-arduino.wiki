@@ -45,6 +45,15 @@ The copter was coded with a fixed set of instructions describing a particular pa
 
 The Bind refers to establishment of connection between the Arduino and the copter. In the initial state the copter has a pair of blue LED's that blink. When the bind is achieved, the LEDs stop blinking. (This is specific to the copter used).
 
+Flying data is transmitted as 8 byte packets in following format:
+Byte 0 = throttle 0-255
+Byte 1 =Yaw 0-255
+Byte 2 =Yaw_trim 0-128
+Byte 3 = Pitch 0-255
+Byte 4 = Roll 0-255
+Byte 5 = Pitch_trim 0-128
+Byte 6 = Roll_trim 0-128
+Byte 7 = Fly/run 0=fly, 16=run (toggle button on handset)
 The code used can be found using the link :
 
 https://github.com/napsternxg/coptermanager-arduino
