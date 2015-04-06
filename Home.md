@@ -90,7 +90,7 @@ We faced a major issue in the SPI pin configuration. Pin 11 on the Galileo was n
 
 Below table shows the exact chart of difference in voltage values on Arduino and Galileo as recorded on the A7105
 
-| Pin | Arduino | Galileo |
+| Pin | Arduino (in Volts) | Galileo (in Volts) |
 |:---:|:-------:|:-------:|
 | GIO1 | 0 | 0 |
 | VDD | 3.3 | 3.3 |
