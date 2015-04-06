@@ -52,6 +52,7 @@ Video Demo:
 Using the same serial protocol we can talk to the copter through the computer as well. The copter is controlled through keyboard inputs on a webserver.
 
 The code can be found here:
+
 http://www.instructables.com/id/Easy-Android-controllable-PC-Interfaceable-Relati/?ALLSTEPS
 
 ## Issues with porting on Galileo
