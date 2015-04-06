@@ -14,9 +14,9 @@ This project involved hacking into a mini quad copter system (Hubson X4) to be a
 * 1.Amic A7105 Wireless RF 2.4GHz Transceiver Module 2400-2483M 3.3V FSK GFSK
 * 2.Breadboard
 * 3.Resistor
-4.Jumper wires
-5.Solder equipment
-6.Lab space and patience
+* 4.Jumper wires
+* 5.Solder equipment
+* 6.Lab space and patience
 
 The objective is to replace the controller for the quadcopter by the arduino. Thus,we use the arduino coded with the transmit instructions which are then relayed wireless-ly to the copter by an RF Tx module.
 
