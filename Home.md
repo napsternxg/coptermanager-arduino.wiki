@@ -11,9 +11,9 @@ This project involved hacking into a mini quad copter system (Hubson X4) to be a
 ## Building the Transmitter Circuit
 
 ### Components:
-1.Amic A7105 Wireless RF 2.4GHz Transceiver Module 2400-2483M 3.3V FSK GFSK
-2.Breadboard
-3.Resistor
+* 1.Amic A7105 Wireless RF 2.4GHz Transceiver Module 2400-2483M 3.3V FSK GFSK
+* 2.Breadboard
+* 3.Resistor
 4.Jumper wires
 5.Solder equipment
 6.Lab space and patience
