@@ -9,7 +9,7 @@ This project involved hacking into a mini quad copter system (Hubson X4) to be a
 
 ## Building the Transmitter Circuit
 
-Components:
+### Components:
 1.Amic A7105 Wireless RF 2.4GHz Transceiver Module 2400-2483M 3.3V FSK GFSK
 2.Breadboard
 3.Resistor
@@ -47,9 +47,10 @@ The copter was coded with a fixed set of instructions describing a particular pa
 
 The Bind refers to establishment of connection between the Arduino and the copter. In the initial state the copter has a pair of blue LED's that blink. When the bind is achieved, the LEDs stop blinking. (This is specific to the copter used).
 
-Flying data is transmitted as 8 byte packets in following format:
+### Flying data is transmitted as 8 byte packets in following format:
 
 Byte 0 = throttle 0-255
+
 Byte 1 =Yaw 0-255
 Byte 2 =Yaw_trim 0-128
 Byte 3 = Pitch 0-255
