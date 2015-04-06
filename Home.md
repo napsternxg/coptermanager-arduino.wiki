@@ -38,7 +38,7 @@ The objective is to replace the controller for the quadcopter by the arduino. Th
 
 The circuit was built on a breadboard.
 
-****For the transmitter the circuit schematic is as follows:
+For the transmitter the circuit schematic is as follows:
 
 ![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
