@@ -1,22 +1,21 @@
 Welcome to the coptermanager-arduino wiki!
 
 # Overview
-This project involved hacking into a mini quad copter system to be able to control it using an Arduino. There were three main stages : **Building the Transmitter circuit, coding to Bind and Fly the copter and controlling the copter through keyboard inputs on a website.**
+This project involved hacking into a mini quad copter system to be able to control it using an Arduino. There were three main stages : **Building the Transmitter circuit, coding to Bind and Fly the copter and controlling the copter through keyboard inputs on a webserver.**
+
 
 ## Building the Transmitter Circuit
 
 Components:
 1.Amic A7105 Wireless RF 2.4GHz Transceiver Module 2400-2483M 3.3V FSK GFSK
 2.Breadboard
-3.Jumper wires
-4.Solder equipment
-5.Lab space and patience
+3.Resistor
+4.Jumper wires
+5.Solder equipment
+6.Lab space and patience
 
 The objective is to replace the controller for the quadcopter by the arduino. Thus,we use the arduino coded with the transmit instructions which are then relayed wireless-ly to the copter by an RF Tx module.
 
-For the transmitter the circuit schematic is as follows:
-
-![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
 ### Pin config:
 
@@ -30,14 +29,30 @@ For the transmitter the circuit schematic is as follows:
 |   6    |    SDIO   |   SPI Data I/O                   |
 |   7    |    GIO1   |   General　Purpose I/O1          |
 |   8    |    GIO2   |   General Purpose I/O 2          |
+
+For the transmitter the circuit schematic is as follows:
+
+![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
+
+The circuit was built on a breadboard.
+
 ## Code for Copter Bind and Fly
+
+The copter was coded with a fixed set of instructions describing a particular path. The controls for the throttle, rudder,aileron, elevator are al listed in the code and can be changed to alter the path.
+
+The code used can be found using the link :
 https://github.com/napsternxg/coptermanager-arduino
 
-Video:
+Video Demo:
 [[https://www.youtube.com/watch?v=K07c37xvlz4]]
+
+
 ## Using Keyboard inputs over a web-based server
 
-Video:
+Using the same serial protocol we can talk to the copter through the computer as well. The copter is controlled through keyboard inputs on a webserver.
+
+The code can be found here:
+http://www.instructables.com/id/Easy-Android-controllable-PC-Interfaceable-Relati/?ALLSTEPS
 
 ## Issues with porting on Galileo
 
@@ -49,6 +64,8 @@ Galileo pin config: http://www.intel.com/newsroom/kits/quark/galileo/pdfs/Intel_
 Arduino pin config: http://arduino.cc/en/main/arduinoBoardUno
 Arduino Galileo: http://arduino.cc/en/ArduinoCertified/IntelGalileo
 
+##Next Steps:
+1. Build the circuit on a vector board for more robust connections.
 
 ## References
 Hubsan X4 hacking: http://www.rcgroups.com/forums/showthread.php?t=1954078
