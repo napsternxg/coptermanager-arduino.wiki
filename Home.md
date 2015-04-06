@@ -18,14 +18,7 @@ For the transmitter the circuit schematic is as follows:
 
 ![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
-Pin config:
-Colons can be used to align columns.
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+### Pin config:
 
 | Pin no.|  Symbols  | Function Description             |
 | -------|:---------:|:--------------------------------:|
