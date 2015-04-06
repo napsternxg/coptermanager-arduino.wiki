@@ -22,16 +22,18 @@ The objective is to replace the controller for the quadcopter by the arduino. Th
 
 ### RF module pin config:
 
-| Pin no.|  Symbols  | Function Description             |
-| -------|:---------:|:--------------------------------:|
-|   1    |    GND    |          Ground                  |
-|   2    |    Vin    |   RF Module Supply Voltage Input |
-|   3    |    NC     |   NO Connection                  |
-|   4    |    SCS    |   SPI Chip Selection             |
-|   5    |    SCK    |   SPI Clock                      |
-|   6    |    SDIO   |   SPI Data I/O                   |
-|   7    |    GIO1   |   General　Purpose I/O1          |
-|   8    |    GIO2   |   General Purpose I/O 2          |
+![](https://slack-files.com/files-tmb/T03E2PC82-F049ZB81P-00c983509a/a7105_pin_definition_360.png)
+
+|  Symbols  | Function Description             |
+|:---------:|:--------------------------------:|
+|    GND    |          Ground                  |
+|    Vin    |   RF Module Supply Voltage Input |
+|    NC     |   No Connection                  |
+|    SCS    |   SPI Chip Selection             |
+|    SCK    |   SPI Clock                      |
+|    SDIO   |   SPI Data I/O                   |
+|    GIO1   |   General　Purpose I/O1          |
+|    GIO2   |   General Purpose I/O 2          |
 
 For the transmitter the circuit schematic is as follows:
 
