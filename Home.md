@@ -1,7 +1,10 @@
 Welcome to the coptermanager-arduino wiki!
 
 # Overview
-This project involved hacking into a mini quad copter system to be able to control it using an Arduino. There were three main stages : **Building the Transmitter circuit, coding to Bind and Fly the copter and controlling the copter through keyboard inputs on a webserver.**
+This project involved hacking into a mini quad copter system (Hubson X4) to be able to control it using an Arduino. There were three main stages :+1: 
+*  **Building the Transmitter circuit
+*  **coding to Bind and Fly the copter 
+*  **controlling the copter through keyboard inputs on a webserver.**
 
 
 ## Building the Transmitter Circuit
@@ -39,6 +42,8 @@ The circuit was built on a breadboard.
 ## Code for Copter Bind and Fly
 
 The copter was coded with a fixed set of instructions describing a particular path. The controls for the throttle, rudder,aileron, elevator are al listed in the code and can be changed to alter the path.
+
+The Bind refers to establishment of connection between the Arduino and the copter. In the initial state the copter has a pair of blue LED's that blink. When the bind is achieved, the LEDs stop blinking. (This is specific to the copter used).
 
 The code used can be found using the link :
 
