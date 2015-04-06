@@ -23,7 +23,7 @@ The objective is to replace the controller for the quadcopter by the arduino. Th
 
 ### RF module pin config:
 
-![](https://slack-files.com/files-tmb/T03E2PC82-F049ZB81P-00c983509a/a7105_pin_definition_360.png)
+![A7105 module](https://slack-files.com/files-tmb/T03E2PC82-F049ZB81P-00c983509a/a7105_pin_definition_360.png)
 
 |  Symbols  | Function Description             |
 |:---------:|:--------------------------------:|
@@ -40,7 +40,7 @@ The circuit was built on a breadboard.
 
 For the transmitter the circuit schematic is as follows:
 
-![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
+![Final Circuit Connections](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
 A more detailed description of the Arduion pins can be found here:
 
@@ -85,6 +85,21 @@ https://github.com/napsternxg/coptermanager-simple
 ## Issues with porting on Galileo
 
 We tried running the same code with same pin connections on the Arduino part of Intel Galileo Gen 2 but we were unsuccessful. The issues is probably with the SPI pin header. 
+
+We faced a major issue in the SPI pin configuration. Pin 11 on the Galileo was not acting the same way as Pin 11 on the Arduino. We checked the voltage across major pins on both arduino and galileo and found the difference only on Pin 11 which is connected to the SDIO pin on A7105. The voltage on Pin 11 is 0 when using on a galileo but on arduino it gives a good 3.79 volts. 
+
+Below table shows the exact chart of difference in voltage values on Arduino and Galileo as recorded on the A7105
+
+| Pin | Arduino | Galileo |
+|:---:|:-------:|:-------:|
+| GIO1 | 0 | 0 |
+| VDD | 3.3 | 3.3 |
+| GND | 0 | 0 |
+| SCS | 4.15 | 4.15 |
+| SCK | 0 | 0 |
+| SDIO | 3.79 | 0 |
+
+We feel the difference in the SDIO pin which is connected to the MOSI pin on the respective boards is the issue. We also found that there are some known issues related to the SPI pin config on Galileo.
 
 Some references to the SPI pin issues on Galileo:
 http://www.emutexlabs.com/component/content/article?id=203:getting-started-with-intel-galileo-gen-2
