@@ -17,7 +17,7 @@ Components:
 The objective is to replace the controller for the quadcopter by the arduino. Thus,we use the arduino coded with the transmit instructions which are then relayed wireless-ly to the copter by an RF Tx module.
 
 
-### Pin config:
+### RF module pin config:
 
 | Pin no.|  Symbols  | Function Description             |
 | -------|:---------:|:--------------------------------:|
@@ -41,6 +41,7 @@ The circuit was built on a breadboard.
 The copter was coded with a fixed set of instructions describing a particular path. The controls for the throttle, rudder,aileron, elevator are al listed in the code and can be changed to alter the path.
 
 The code used can be found using the link :
+
 https://github.com/napsternxg/coptermanager-arduino
 
 Video Demo:
