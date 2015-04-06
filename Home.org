@@ -18,11 +18,17 @@ For the transmitter the circuit schematic is as follows:
 
 ![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
+Pin config:
+
+
 
 
 
 ## Code for Copter Bind and Fly
 https://github.com/napsternxg/coptermanager-arduino
+
+Video:
+[[https://www.youtube.com/watch?v=K07c37xvlz4]]
 ## Using Keyboard inputs over a web-based server
 
 Video:
