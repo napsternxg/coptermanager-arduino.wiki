@@ -55,3 +55,12 @@ http://www.emutexlabs.com/component/content/article?id=203:getting-started-with-
 Galileo pin config: http://www.intel.com/newsroom/kits/quark/galileo/pdfs/Intel_Galileo_Datasheet.pdf
 Arduino pin config: http://arduino.cc/en/main/arduinoBoardUno
 Arduino Galileo: http://arduino.cc/en/ArduinoCertified/IntelGalileo
+
+
+## References
+Hubsan X4 hacking: http://www.rcgroups.com/forums/showthread.php?t=1954078
+
+Hubsan X4 TX/RX protocol - https://bitbucket.org/PhracturedBlue/deviation/src/10c40cb9b6712bbfb7e6bac10d1768eb1dc6f732/doc/Hubsan.txt?at=default
+
+http://www.instructables.com/id/Easy-Android-controllable-PC-Interfaceable-Relati/?ALLSTEPS
+http://hackaday.com/2013/11/19/hacking-a-cheap-toy-quadcopter-to-work-with-arduino/
