@@ -59,7 +59,8 @@ Using the same serial protocol we can talk to the copter through the computer as
 
 The code can be found here:
 
-http://www.instructables.com/id/Easy-Android-controllable-PC-Interfaceable-Relati/?ALLSTEPS
+https://github.com/napsternxg/coptermanager-simple
+
 
 ## Issues with porting on Galileo
 
