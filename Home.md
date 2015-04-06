@@ -27,7 +27,7 @@ The objective is to replace the controller for the quadcopter by the arduino. Th
 |  Symbols  | Function Description             |
 |:---------:|:--------------------------------:|
 |    GND    |          Ground                  |
-|    Vin    |   RF Module Supply Voltage Input |
+|    VDD    |   RF Module Supply Voltage Input |
 |    NC     |   No Connection                  |
 |    SCS    |   SPI Chip Selection             |
 |    SCK    |   SPI Clock                      |
@@ -35,7 +35,8 @@ The objective is to replace the controller for the quadcopter by the arduino. Th
 |    GIO1   |   General　Purpose I/O1          |
 |    GIO2   |   General Purpose I/O 2          |
 
-For the transmitter the circuit schematic is as follows:
+
+**For the transmitter the circuit schematic is as follows:
 
 ![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
