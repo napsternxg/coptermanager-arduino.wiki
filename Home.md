@@ -28,6 +28,7 @@ Colons can be used to align columns.
 | zebra stripes | are neat      |    $1 |
 
 | Pin no.|  Symbols  | Function Description             |
+| -------|:---------:| --------------------------------:|
 |   1    |    GND    |          Ground                  |
 |   2    |    Vin    |   RF Module Supply Voltage Input |
 |   3    |    NC     |   NO Connection                  |
