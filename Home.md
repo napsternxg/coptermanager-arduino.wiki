@@ -2,9 +2,9 @@ Welcome to the coptermanager-arduino wiki!
 
 # Overview
 This project involved hacking into a mini quad copter system (Hubson X4) to be able to control it using an Arduino. There were three main stages :+1: 
-*  **Building the Transmitter circuit
-*  Coding to Bind and Fly 
-*  Controlling through keyboard inputs on a webserver.**
+*  **Building the Transmitter circuit**
+*  **Coding to Bind and Fly** 
+*  **Controlling through keyboard inputs on a webserver.**
 
 
 ## Building the Transmitter Circuit
