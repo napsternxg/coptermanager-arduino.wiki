@@ -27,9 +27,15 @@ Colons can be used to align columns.
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
-
-
-
+| Pin no.|  Symbols  | Function Description             |
+|   1    |    GND    |          Ground                  |
+|   2    |    Vin    |   RF Module Supply Voltage Input |
+|   3    |    NC     |   NO Connection                  |
+|   4    |    SCS    |   SPI Chip Selection             |
+|   5    |    SCK    |   SPI Clock                      |
+|   6    |    SDIO   |   SPI Data I/O                   |
+|   7    |    GIO1   |   General　Purpose I/O1          |
+|   8    |    GIO2   |   General Purpose I/O 2          |
 ## Code for Copter Bind and Fly
 https://github.com/napsternxg/coptermanager-arduino
 
