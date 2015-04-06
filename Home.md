@@ -36,12 +36,15 @@ The objective is to replace the controller for the quadcopter by the arduino. Th
 |    GIO1   |   General　Purpose I/O1          |
 |    GIO2   |   General Purpose I/O 2          |
 
+The circuit was built on a breadboard.
 
 **For the transmitter the circuit schematic is as follows:
 
 ![](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
 
-The circuit was built on a breadboard.
+A more detailed description of the Arduion pins can be found here:
+
+http://arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf
 
 ## Code for Copter Bind and Fly
 
@@ -61,6 +64,7 @@ The Bind refers to establishment of connection between the Arduino and the copte
 | Byte 5 | Pitch_trim 0-128 |
 | Byte 6 | Roll_trim 0-128 |
 | Byte 7 | Fly/run 0=fly, 16=run (toggle button on handset) |
+
 The code used can be found using the link :
 
 https://github.com/napsternxg/coptermanager-arduino
