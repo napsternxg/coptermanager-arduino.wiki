@@ -122,8 +122,11 @@ Intrigued by the differences, we made use of a Logic Analyzer to visually interp
 ###Galileo MOSI and Clock
 ![](https://slack-files.com/files-tmb/T03E2PC82-F04GJLYD2-6296d49803/img_20150422_195153_720.png)
 
-![](https://slack-files.com/files-tmb/T03E2PC82-F04H6ME85-b1544c6ace/img_20150422_200024_720.png)
+On comparing the MOSI signals between the two, it was found that unlike the signal on the Arduino, the MOSI signal on the galileo was active low (i.e its idle state was HIGH). This was found to be a significant difference in the functioning of the two boards.
 
+###ICSP MOSI and Clock
+![](https://slack-files.com/files-tmb/T03E2PC82-F04H6ME85-b1544c6ace/img_20150422_200024_720.png)
+We could confirm that the ICSP MOSI and clock pins are similar to the Digital PWM MOSI and Clock pins.
 
 ## Arduino Galileo Communication:
 
