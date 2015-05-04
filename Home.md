@@ -198,6 +198,14 @@ In order to solve this issue I tried the following commands:
 	
 The last command seemed to have caused some major issue because of which the board stopped working and even on rebooting the SSH communication was lost. 
 
+## Integration with Google Cardboard
+
+Further work was started with regards to controlling the quadcopter with Google Cardboard and VR, but current problems with migrating over to the Galileo were undercutting any use in expanding the project to cover Cardboard. The idea was to use the coordinates from the phone's accelerometer and gyroscope and the calculate quaternions to build a location that the VR headset's normal is pointing to, and to use the magnet on the side as a control interface for the throttle. However, there is a serious lack of control interfaces on the Google Cardboard anyhow and most development for the Cardboard involves using Android Studio in conjunction with Unity. However, the lack of any desirable results on the Galileo in terms of a serial connection and SPI communication across the 3-wire SPI bus led to a complete halt on the VR portion of the project. 
+
+For reference: 
+
+http://developer.android.com/tools/studio/index.html
+http://unity3d.com/unity
 
 ## References
 Hubsan X4 hacking: http://www.rcgroups.com/forums/showthread.php?t=1954078
