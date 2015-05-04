@@ -40,7 +40,7 @@ The circuit was built on a breadboard.
 
 For the transmitter the circuit schematic is as follows:
 
-![Final Circuit Connections](https://slack-files.com/files-tmb/T03E2PC82-F047QMWGQ-ed63ad578f/arduino_connections_360.png) 
+![Final Circuit Connections](https://slack-files.com/files-tmb/T03E2PC82-F04MVFH83-a5d6bfa6c7/arduino_connections2_360.png) 
 
 For the second half of the project we upgraded our circuit to a perf board and converted into a shield for the arduino/galileo.
 
