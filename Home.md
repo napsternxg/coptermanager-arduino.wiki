@@ -132,6 +132,8 @@ On comparing the MOSI signals between the two, it was found that unlike the sign
 ![](https://slack-files.com/files-tmb/T03E2PC82-F04H6ME85-b1544c6ace/img_20150422_200024_720.png)
 We could confirm that the ICSP MOSI and clock pins are similar to the Digital PWM MOSI and Clock pins.
 
+
+
 ## Arduino Galileo Communication:
 
 We decided to try out another approach where in we run our transmitter module on the arduino but send the signals to the board using the serial port pins of galileo instead of the USB serial connection from laptop. 
@@ -140,11 +142,11 @@ The serial port of the Arduino and galileo can be accessed using the Rx (Pin 0)/
 
 This required the following changes in the circuit:
 
-|Arduino|Galilao|
-|:....:|:......:|
-|Rx (Pin 0)|Tx (Pin 1)|
-|Tx (Pin 1)|Rx (Pin 0)|
-|GND|GND|
+ | Arduino | Galilao | 
+ | :-----: | :-------: | 
+ | Rx (Pin 0) | Tx (Pin 1) | 
+ | Tx (Pin 1) | Rx (Pin 0) | 
+ | GND | GND | 
 
 The GND to GND connection is really important for the communication to happen. 
 
@@ -181,11 +183,12 @@ Resources:
 * [How to program UART serial from Linux on Galileo Gen 2?](https://communities.intel.com/message/261155#261155)
 * [Arduino Serial](http://www.arduino.cc/en/Reference/Serial)
 
+## Issues with Galileo
 
+After setting the communication circuit between galileo and arduino, we were not able to get the communication working. The galileo was not sending or receiving or sending any signals. 
 
-##Next Steps:
-1. Build the circuit on a vector board for more robust connections.
-2. Experiment with Google Cardboard for the VR factor.
+We used the same node.js code on galileo, as was used on the laptop to communicate with the arduino, to send copter control data to the arduino. We were getting an "Illegal Instruction" error while running this code. This points towards the fact that some of the libraries, especially the serial communication library (suspected) is causing the problem. The error is a node specific error which happens when the binaries for a library are not built for a given architecture. 
+
 
 ## References
 Hubsan X4 hacking: http://www.rcgroups.com/forums/showthread.php?t=1954078
