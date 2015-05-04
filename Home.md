@@ -128,6 +128,12 @@ On comparing the MOSI signals between the two, it was found that unlike the sign
 ![](https://slack-files.com/files-tmb/T03E2PC82-F04H6ME85-b1544c6ace/img_20150422_200024_720.png)
 We could confirm that the ICSP MOSI and clock pins are similar to the Digital PWM MOSI and Clock pins.
 
+## Arduino Shield
+
+We have created an arduino shield of our transmitter circuit which fits well even on the galileo:
+
+![Arduino Shield](https://slack-files.com/files-tmb/T03E2PC82-F04MTTMEM-e46392e373/img_20150504_095846_720.png)
+![Arduino Shield](https://slack-files.com/files-tmb/T03E2PC82-F04MTTW0K-1306b48e8c/img_20150504_095909_720.png)
 ## Arduino Galileo Communication:
 
 We decided to try out another approach where in we run our transmitter module on the arduino but send the signals to the board using the serial port pins of galileo instead of the USB serial connection from laptop. 
@@ -136,11 +142,11 @@ The serial port of the Arduino and galileo can be accessed using the Rx (Pin 0)/
 
 This required the following changes in the circuit:
 
-|Arduino|Galilao|
-|:....:|:......:|
-|Rx (Pin 0)|Tx (Pin 1)|
-|Tx (Pin 1)|Rx (Pin 0)|
-|GND|GND|
+| Arduino | Galilao |
+|:-------:|:-------:|
+| Rx (Pin 0) | Tx (Pin 1) |
+| Tx (Pin 1) | Rx (Pin 0) |
+| GND | GND |
 
 The GND to GND connection is really important for the communication to happen. 
 
