@@ -135,6 +135,7 @@ We decided to try out another approach where in we run our transmitter module on
 The serial port of the Arduino and galileo can be accessed using the Rx (Pin 0)/Tx (Pin1) pins of each of the board. 
 
 This required the following changes in the circuit:
+
 |Arduino|Galilao|
 |:....:|:......:|
 |Rx (Pin 0)|Tx (Pin 1)|
@@ -142,6 +143,10 @@ This required the following changes in the circuit:
 |GND|GND|
 
 The GND to GND connection is really important for the communication to happen. 
+
+This is how the final circuit looks:
+
+![Galileo to Arduino communication](https://slack-files.com/files-tmb/T03E2PC82-F04MTRY45-c5ec57db49/1430751741668-224914085_720.png)
 
 **In this setting the arduino should be powered by its own power supply instead of using power from a USB port. **
 
