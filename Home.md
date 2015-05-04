@@ -191,6 +191,13 @@ After setting the communication circuit between galileo and arduino, we were not
 
 We used the same node.js code on galileo, as was used on the laptop to communicate with the arduino, to send copter control data to the arduino. We were getting an "Illegal Instruction" error while running this code. This points towards the fact that some of the libraries, especially the serial communication library (suspected) is causing the problem. The error is a node specific error which happens when the binaries for a library are not built for a given architecture. 
 
+In order to solve this issue I tried the following commands:
+	opkg update
+	opkg upgrade
+	opkg upgrade --force-overwrite
+	
+The last command seemed to have caused some major issue because of which the board stopped working and even on rebooting the SSH communication was lost. 
+
 
 ## References
 Hubsan X4 hacking: http://www.rcgroups.com/forums/showthread.php?t=1954078
