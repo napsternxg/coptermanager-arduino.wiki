@@ -125,6 +125,52 @@ Intrigued by the differences, we made use of a Logic Analyzer to visually interp
 ![](https://slack-files.com/files-tmb/T03E2PC82-F04H6ME85-b1544c6ace/img_20150422_200024_720.png)
 
 
+## Arduino Galileo Communication:
+
+We decided to try out another approach where in we run our transmitter module on the arduino but send the signals to the board using the serial port pins of galileo instead of the USB serial connection from laptop. 
+
+The serial port of the Arduino and galileo can be accessed using the Rx (Pin 0)/Tx (Pin1) pins of each of the board. 
+
+This required the following changes in the circuit:
+|Arduino|Galilao|
+|:....:|:......:|
+|Rx (Pin 0)|Tx (Pin 1)|
+|Tx (Pin 1)|Rx (Pin 0)|
+|GND|GND|
+
+The GND to GND connection is really important for the communication to happen. 
+
+**In this setting the arduino should be powered by its own power supply instead of using power from a USB port. **
+
+Next, we can try to send data from galileo to Arduino using the Rx/Tx pins. 
+
+The, code to setting up the the serial port or galileo is:
+
+	cd /sys/class/gpio                                                                         
+	echo -n "28" > export
+	echo -n "32" > export
+	echo -n "45" > export
+	cd gpio28
+	echo -n "out" > direction
+	echo -n "0" > value
+	cd gpio32
+	echo -n "out" > direction
+	echo -n "1" > value
+	cd gpio45
+	echo -n "out" > direction
+	echo -n "1" > value
+	stty -F /dev/ttyS0 115200                    //change to the baud rate you want to use
+	echo "Configured Rx Tx pins"
+	echo -n "value" > dev/ttyS0             //change value for what you want to write
+	cat /dev/ttyS0                                //read from UART
+
+Resources: 
+* [How to open serial port in Galileo Gen 2?](https://communities.intel.com/message/273558)
+* [How to program UART serial from Linux on Galileo Gen 2?](https://communities.intel.com/message/261155#261155)
+* [Arduino Serial](http://www.arduino.cc/en/Reference/Serial)
+
+
+
 ##Next Steps:
 1. Build the circuit on a vector board for more robust connections.
 2. Experiment with Google Cardboard for the VR factor.
