@@ -107,6 +107,20 @@ Galileo pin config: http://www.intel.com/newsroom/kits/quark/galileo/pdfs/Intel_
 Arduino pin config: http://arduino.cc/en/main/arduinoBoardUno
 Arduino Galileo: http://arduino.cc/en/ArduinoCertified/IntelGalileo
 
+## Arduino vs Galileo 
+
+After several attempts to figure out the difference between the two boards, we learnt several new things. Initially, we found the voltages on the MOSI( Pin 11) of the boards to be fairly different which led us to believe that the boards have a different circuit architecture. The voltage comparision is shown in the previous section.
+
+The next step was to figure out if any other pin on the board could be used for the purpose of our project.
+We found that the ICSP pins had a MOSI  pin as well. We tried that out and found it to behave exactly the same way as the MOSI (Pin 11). However, it was not useful for the project.
+
+Intrigued by the differences, we made use of a Logic Analyzer to visually interpret the voltage differences between the corresponding pins of the two boards with the same code. This experiment gave us a pretty good insight on the difference in the nature of the two boards.  
+
+Arduino Uno MOSI and Clock
+![](https://slack-files.com/files-tmb/T03E2PC82-F04GJL8V8-9745d8a9a1/img_20150422_194956_720.png)
+
+Galileo MOSI and Clock
+![](https://slack-files.com/files-tmb/T03E2PC82-F04GJLYD2-6296d49803/img_20150422_195153_720.png)
 ##Next Steps:
 1. Build the circuit on a vector board for more robust connections.
 2. Experiment with Google Cardboard for the VR factor.
