@@ -122,6 +122,8 @@ Intrigued by the differences, we made use of a Logic Analyzer to visually interp
 ###Galileo MOSI and Clock
 ![](https://slack-files.com/files-tmb/T03E2PC82-F04GJLYD2-6296d49803/img_20150422_195153_720.png)
 
+![](https://slack-files.com/files-tmb/T03E2PC82-F04H6ME85-b1544c6ace/img_20150422_200024_720.png)
+
 
 ##Next Steps:
 1. Build the circuit on a vector board for more robust connections.
