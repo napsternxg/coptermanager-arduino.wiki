@@ -142,11 +142,13 @@ The serial port of the Arduino and galileo can be accessed using the Rx (Pin 0)/
 
 This required the following changes in the circuit:
 
- | Arduino | Galilao | 
- | :-----: | :-------: | 
- | Rx (Pin 0) | Tx (Pin 1) | 
- | Tx (Pin 1) | Rx (Pin 0) | 
- | GND | GND | 
+
+| Arduino | Galilao | 
+|:-----:|:-------:| 
+| Rx (Pin 0) | Tx (Pin 1) | 
+| Tx (Pin 1) | Rx (Pin 0) | 
+| GND | GND | 
+
 
 The GND to GND connection is really important for the communication to happen. 
 
